@@ -1,0 +1,11 @@
+{
+    "id":  "Jader",
+    "name":  "Jader",
+    "author":  "Zzy、Zhl、Zzy的朋友们",
+    "description":  "用于传播玉石知识，修改初始卡组，增加了新的卡牌、遗物和一个先古之民。卡图由AI生成。",
+    "version":  "v1.0",
+    "has_pck":  true,
+    "has_dll":  true,
+    "dependencies":  ["BaseLib"],
+    "affects_gameplay":  false
+}
